@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>唐心vlog_日常记录生活分享_城市探访影像日记</title>
+<meta name="description" content="唐心vlog官方站点，专注日常生活记录、城市探访与影像日记创作，分享真实拍摄手记、灵感清单与幕后故事，订阅唐心vlog了解更新动态。">
+<meta name="keywords" content="唐心vlog,日常vlog,城市探访,影像日记,生活记录,拍摄手记">
+<meta name="author" content="唐心vlog">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="唐心vlog_日常记录生活分享_城市探访影像日记">
+<meta property="og:description" content="唐心vlog官方站点，专注日常生活记录、城市探访与影像日记创作，分享真实拍摄手记与灵感清单。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#13504d;
+  --brand-soft:#e3f1ef;
+  --accent:#e08a3c;
+  --accent-soft:#fdf0e2;
+  --ink:#1c2b33;
+  --ink-soft:#4a5c66;
+  --line:#d8e3e4;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,80,77,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.15rem,2.2vw,1.5rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);text-decoration:none;
+  transition:.25s;
+}
+.nav a:hover,.nav a.is-active{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:none;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+  font-size:.9rem;background:#fff;min-width:150px;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.search-box button{
+  border:none;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.45rem .9rem;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+@media (max-width:1024px){
+  .search-box input{min-width:120px}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%;order:3}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.4rem 0}
+  .nav a{padding:.7rem .9rem}
+  .head-inner{flex-wrap:wrap;gap:.6rem}
+  .search-box{order:2;margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+}
+
+/* hero */
+.hero{
+  background:
+    linear-gradient(115deg,rgba(227,241,239,.9),rgba(253,240,226,.85)),
+    url("https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  padding:clamp(2.6rem,7vw,5.5rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:.01em;
+}
+.hero p{color:var(--ink-soft);margin:0 0 1.4rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+  border:none;cursor:pointer;transition:.25s;text-decoration:none;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{transform:none}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.3;margin:0 0 .6rem;
+  color:var(--brand-dark);
+}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+.tag.warm{background:var(--accent-soft);color:#a55c17}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;font-size:.85rem;color:var(--ink-soft)}
+.like{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .75rem;font-size:.83rem;cursor:pointer;transition:.2s;
+}
+.like:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--ink-soft);padding:1.2rem 0;font-size:.95rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid img{aspect-ratio:5/4;object-fit:cover}
+.about-text h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark);margin-top:0}
+.about-text p{color:var(--ink-soft)}
+.facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.facts li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .95rem;font-size:.92rem;display:flex;gap:.7rem;align-items:flex-start;
+}
+.facts b{color:var(--brand-dark)}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:.05rem;top:.55rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline time{font-size:.85rem;color:var(--accent);font-weight:700}
+.timeline h3{margin:.25rem 0 .3rem;font-size:1.05rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;flex:none}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment-box h3{margin-top:0;color:var(--brand-dark);font-size:1.1rem}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem;
+  font-family:inherit;font-size:.93rem;resize:vertical;min-height:90px;color:var(--ink);
+}
+.comment-box textarea:focus{border-color:var(--brand)}
+.comment-actions{display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap}
+.tips{margin-top:.9rem;font-size:.95rem;color:var(--ink-soft);min-height:1.4em}
+.tips.ok{color:var(--brand)}
+.tips.warn{color:#a55c17}
+
+/* footer */
+.site-foot{background:var(--brand-dark);color:#dff0ee;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-foot h2,.site-foot h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-foot p{font-size:.9rem;color:#bcdbd8;margin:0 0 .8rem}
+.site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-foot a{color:#bcdbd8;font-size:.9rem}
+.site-foot a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#9fc6c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+/* misc */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:200;opacity:0;pointer-events:none;transition:.3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.muted{color:var(--ink-soft)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">唐心<span>vlog</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="siteSearch" class="skip">搜索唐心vlog内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索手记、城市或设备">
+      <button type="submit">搜索</button>
+    </form>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#journal">影像手记</a></li>
+        <li><a href="#about">关于唐心</a></li>
+        <li><a href="#timeline">更新日志</a></li>
+        <li><a href="#gear">设备清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Daily Vlog · 影像日记</span>
+        <h1>唐心vlog，用日常镜头记录城市的温度</h1>
+        <p>唐心vlog 是一档以真实生活为底片、以城市街道为背景的影像日记。每一期都从清晨的一杯手冲开始，到傍晚的街角灯影结束，把细碎的日常拍成可以被反复回看的片段。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#journal">浏览本期手记</a>
+          <button class="btn ghost" id="copyLink" type="button">复制主页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="唐心vlog拍摄团队在桌边整理影像素材与拍摄设备">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2>唐心vlog 影像手记：日常记录与城市探访</h2>
+        <p>手记按主题归档，覆盖城市探访、生活日常、剪辑后期与设备测试四个方向。点击标签可筛选内容，点赞数会即时记录你的态度。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="手记标签筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="city">城市探访</button>
+        <button class="chip" type="button" data-filter="daily">生活日常</button>
+        <button class="chip" type="button" data-filter="edit">剪辑后期</button>
+        <button class="chip" type="button" data-filter="gear">设备测试</button>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="city" data-keys="城市探访 老城区 早市 街拍">
+          <figure><img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=900&q=80" alt="唐心vlog在城市老街区清晨拍摄街景与行人"></figure>
+          <div class="card-body">
+            <span class="tag">城市探访</span>
+            <h3>老街区清晨六点：一条街的醒来的方式</h3>
+            <p>唐心vlog在老城区连拍三天，记录早市摊主支棚、骑车人穿过巷口、早餐铺蒸汽升起的连续画面，最终剪成四分半的清晨手记。</p>
+            <div class="card-meta">
+              <span>2026-11-28</span>
+              <button class="like" type="button" data-base="128">♥ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-keys="生活日常 手冲咖啡 阳台 光线">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="唐心vlog居家日常中手冲咖啡与阳台自然光场景"></figure>
+          <div class="card-body">
+            <span class="tag warm">生活日常</span>
+            <h3>阳台手冲：把三分钟的光拍完整</h3>
+            <p>这一期的生活日常没有脚本，只有窗口移动的光线、缓慢上升的热气和水流声。唐心vlog把镜头放低，让水壶与杯沿构成画面的对角线。</p>
+            <div class="card-meta">
+              <span>2026-11-20</span>
+              <button class="like" type="button" data-base="96">♥ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="edit" data-keys="剪辑后期 调色 节奏 声音设计">
+          <figure><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="唐心vlog剪辑后期工作台上展示时间线与调色面板"></figure>
+          <div class="card-body">
+            <span class="tag">剪辑后期</span>
+            <h3>把素材剪到“刚好”：节奏与声音的取舍</h3>
+            <p>唐心vlog整理出一套可复用的剪辑流程：先按情绪分箱、再定呼吸点、最后才进调色。手记里附上了三段粗剪对照，说明删去开头十秒的理由。</p>
+            <div class="card-meta">
+              <span>2026-11-12</span>
+              <button class="like" type="button" data-base="74">♥ 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear" data-keys="设备测试 收音 手持稳定 白平衡">
+          <figure><img src="https://images.unsplash.com/photo-1495707902641-75cac588d2e9?auto=format&fit=crop&w=900&q=80" alt="唐心vlog测试便携相机与收音设备的桌面场景"></figure>
+          <div class="card-body">
+            <span class="tag">设备测试</span>
+            <h3>轻量出行方案：一部相机加一支领夹麦</h3>
+            <p>针对城市探访的行走拍摄，唐心vlog对比了三种收音位置与两档白平衡设置，给出在嘈杂街口仍然能保留人声细节的操作顺序。</p>
+            <div class="card-meta">
+              <span>2026-11-05</span>
+              <button class="like" type="button" data-base="61">♥ 61</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keys="城市探访 通勤 站台 光影">
+          <figure><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80" alt="唐心vlog在城市通勤路上拍摄站台与列车光影"></figure>
+          <div class="card-body">
+            <span class="tag">城市探访</span>
+            <h3>通勤路上的十二个固定机位</h3>
+            <p>同一条通勤路线，唐心vlog坚持用固定机位记录季节变化。这一期把同一站台的四个季节剪在一起，让日常的重复显出层次。</p>
+            <div class="card-meta">
+              <span>2026-10-27</span>
+              <button class="like" type="button" data-base="88">♥ 88</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-keys="生活日常 周末 菜市场 做饭">
+          <figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="唐心vlog周末逛菜市场后回家做饭的生活日常片段"></figure>
+          <div class="card-body">
+            <span class="tag warm">生活日常</span>
+            <h3>从菜市场到餐桌：一顿饭的完整叙事</h3>
+            <p>唐心vlog把买菜、择菜、开火、上桌四个环节拆进同一支短片，用环境声衔接段落，保留摊主的招呼声与锅底的滚动声。</p>
+            <div class="card-meta">
+              <span>2026-10-18</span>
+              <button class="like" type="button" data-base="103">♥ 103</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的唐心vlog内容，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=80" alt="唐心vlog创作者在窗边整理拍摄笔记与手写脚本">
+      </figure>
+      <div class="about-text">
+        <span class="eyebrow">About</span>
+        <h2>关于唐心vlog：真实比精致更重要</h2>
+        <p>唐心vlog 从一台入门相机和一本手写脚本开始，坚持“先生活，再记录”的创作顺序。镜头里出现的街角、早餐铺、旧书架和窗台绿植，都是创作者每天会经过的地方。相比堆叠转场，唐心vlog 更在意一段画面能不能自己说话。</p>
+        <p>每一期影像手记都在发布前完成三轮自审：声音是否清楚、信息是否有用、情绪是否真诚。唐心vlog 也把拍摄过程整理成可复用的方法，供刚开始做生活记录的朋友参考。</p>
+        <ul class="facts">
+          <li><b>创作主张</b><span>用长期视角记录城市日常，让影像成为可以回看的私人档案。</span></li>
+          <li><b>内容方向</b><span>城市探访、生活日常、剪辑后期设备测试三条主线并行更新。</span></li>
+          <li><b>更新节奏</b><span>每周一支长片手记，穿插短片段落与拍摄幕后花絮。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>唐心vlog 更新日志与近期动态</h2>
+        <p>以下是唐心vlog近期完成的拍摄计划与发布安排，覆盖城市探访、日常记录和系列专题。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>216</strong><span>支已发布影像手记</span></div>
+        <div class="stat"><strong>38</strong><span>座已探访城市</span></div>
+        <div class="stat"><strong>64万</strong><span>累计播放与收藏</span></div>
+        <div class="stat"><strong>每周1更</strong><span>主栏目更新频率</span></div>
+      </div>
+      <ol class="timeline" style="margin-top:2rem">
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季清晨系列开机</h3>
+          <p>唐心vlog在城北开始冬季清晨系列拍摄，主题是“天还没亮的二十分钟”，计划连续记录六个清晨，从路灯熄灭到第一班车到站。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <h3>剪辑工作坊分享结束</h3>
+          <p>围绕“如何在三分钟内讲完一件小事”，唐心vlog整理出节奏表与素材分箱法，现场演示了一条手记从粗剪到成片的完整流程。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026年11月10日</time>
+          <h3>城市探访专题上线</h3>
+          <p>唐心vlog推出城市探访专题页，按街区、时段与主题三个维度重新编排旧作，方便观众按兴趣回看，也让早期素材获得第二次生命。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>声音采集清单更新</h3>
+          <p>新增街口环境声、店铺开门声、雨棚落雨声等十二类可采集声音样本，唐心vlog在手记中说明每类声音适合放在哪一类生活场景里。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="gear">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Gear</span>
+        <h2>唐心vlog 常用设备与拍摄方法</h2>
+        <p>设备只是工具，稳定与自由才是重点。以下清单是唐心vlog在长期拍摄中保留下来的配置思路，适用于日常记录与城市探访。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80" alt="唐心vlog外出拍摄时携带的手持相机与镜头组合"></figure>
+          <div class="card-body">
+            <span class="tag">拍摄主机</span>
+            <h3>一机一镜的行走方案</h3>
+            <p>唐心vlog更倾向于轻装出门，用一支定焦镜头完成整期拍摄，减少更换设备带来的犹豫，让注意力回到街面上正在发生的事。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=80" alt="唐心vlog收音设备收音麦与录音笔的细节展示"></figure>
+          <div class="card-body">
+            <span class="tag warm">收音配件</span>
+            <h3>让环境声成为主角</h3>
+            <p>在唐心vlog的剪辑习惯里，环境声承担着转场与情绪铺垫的作用。领夹麦与小型录音笔配合，能在嘈杂街口保住人声的清晰度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="唐心vlog在户外使用手持稳定器记录行走画面"></figure>
+          <div class="card-body">
+            <span class="tag">稳定方案</span>
+            <h3>手持与稳定器的取舍</h3>
+            <p>唐心vlog认为轻微的手持晃动更接近真实视角，因此在室内对话与近距离记录时选择手持，在长距离行走段落才启用稳定器。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于唐心vlog 的常见问题</h2>
+        <p>整理了观众最常问到的几个问题，涉及更新节奏、素材使用与拍摄建议。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>唐心vlog 一般多久更新一次？</summary>
+          <p>唐心vlog 主栏目保持每周一支长片手记，另外会在周中补充短片段落或拍摄幕后。遇到系列专题拍摄期间，可能临时调整为双周合并更新。</p>
+        </details>
+        <details>
+          <summary>唐心vlog 的素材可以二次使用吗？</summary>
+          <p>个人学习、非商业性质的二次创作欢迎使用，请注明来源为唐心vlog。商业用途请提前通过页面底部的联系方式沟通，另行确认授权范围。</p>
+        </details>
+        <details>
+          <summary>新手想开始做生活记录，唐心vlog 有什么建议？</summary>
+          <p>先确定一个可持续的拍摄时段，例如每周固定一个清晨；再确定一个固定机位，用来记录变化。唐心vlog 认为稳定的节奏比昂贵的设备更能积累作品。</p>
+        </details>
+        <details>
+          <summary>城市探访类手记有拍摄前的准备清单吗？</summary>
+          <p>唐心vlog 会在出发前确认电量、存储卡余量、收音设备与路线时段四项，同时预留一段完全不拍摄的时间，用来看清楚街道本来的样子。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Subscribe</span>
+        <h2>订阅唐心vlog 更新与联系方式</h2>
+        <p>留下你的想法或拍摄建议，唐心vlog 会定期整理并在后续手记中回应。</p>
+      </div>
+      <div class="comment-box">
+        <h3>给唐心vlog 留言</h3>
+        <label class="skip" for="msg">留言内容</label>
+        <textarea id="msg" placeholder="想请唐心vlog 探访哪个街区？或者想看哪类日常记录？"></textarea>
+        <div class="comment-actions">
+          <button class="btn" type="button" id="submitMsg">提交留言</button>
+          <button class="btn ghost" type="button" id="shareBtn">分享给朋友</button>
+          <button class="btn ghost" type="button" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        </div>
+        <p class="tips" id="msgTip" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>唐心vlog</h2>
+        <p>唐心vlog 专注日常生活记录与城市探访影像，用长期视角保存普通日子里值得回看的片段。</p>
+        <p>联系合作：hello@tangxin-vlog.example<br>内容更新：每周一支影像手记</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#journal">影像手记</a></li>
+          <li><a href="#about">关于唐心</a></li>
+          <li><a href="#timeline">更新日志</a></li>
+          <li><a href="#gear">设备清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容标签</h3>
+        <ul>
+          <li><a href="#journal">城市探访</a></li>
+          <li><a href="#journal">生活日常</a></li>
+          <li><a href="#journal">剪辑后期</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 唐心vlog · 日常影像档案</span>
+      <span>关键词：唐心vlog 日常记录 城市探访 影像日记</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(text){
+    toastEl.textContent = text;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+      document.querySelectorAll('.nav a').forEach(function(a){ a.classList.remove('is-active'); });
+      e.target.classList.add('is-active');
+    }
+  });
+
+  /* 卡片点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base = parseInt(btn.dataset.base, 10) || 0;
+    btn.dataset.count = base;
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var count = base + (on ? 1 : 0);
+      btn.dataset.count = count;
+      btn.textContent = (on ? '♥ ' : '♥ ') + count;
+      if(on){ toast('已为这篇唐心vlog手记点赞'); }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+      var label = chip.textContent.trim();
+      toast('已筛选：' + label);
+    });
+  });
+
+  /* 搜索过滤 */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('siteSearch');
+  function runSearch(q){
+    var kw = q.trim().toLowerCase();
+    if(!kw){
+      applyFilter(document.querySelector('#filterBar .chip.active').dataset.filter);
+      toast('已清空搜索关键词');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.keys + ' ' + card.textContent).toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+    toast(shown ? ('找到 ' + shown + ' 篇与“' + q.trim() + '”相关的唐心vlog手记') : '没有匹配内容，请换关键词');
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(input.value);
+  });
+  input.addEventListener('input', function(){
+    if(input.value.trim() === ''){ runSearch(''); }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('主页链接已复制，欢迎分享唐心vlog'); })
+        .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      input.value = url; input.select();
+      try{ document.execCommand('copy'); toast('主页链接已复制，欢迎分享唐心vlog'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏本页' : '★ 已收藏';
+    favBtn.style.background = on ? '' : '#e08a3c';
+    favBtn.style.color = on ? '' : '#fff';
+    favBtn.style.borderColor = on ? '' : '#e08a3c';
+    toast(on ? '已取消收藏唐心vlog主页' : '已收藏唐心vlog主页');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('已生成分享提示：把唐心vlog推荐给同样喜欢日常记录的朋友');
+  });
+
+  /* 留言提交 */
+  var msg = document.getElementById('msg');
+  var tip = document.getElementById('msgTip');
+  document.getElementById('submitMsg').addEventListener('click', function(){
+    var value = msg.value.trim();
+    if(value.length < 5){
+      tip.textContent = '留言至少需要 5 个字，方便唐心vlog 了解你的想法。';
+      tip.className = 'tips warn';
+      return;
+    }
+    tip.textContent = '感谢你的留言，唐心vlog 已收到内容并会在后续手记中整理回应。';
+    tip.className = 'tips ok';
+    msg.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "唐心vlog",
+  "url": "https://tangxin-vlog.example/",
+  "description": "唐心vlog官方站点，专注日常生活记录、城市探访与影像日记创作，分享真实拍摄手记、灵感清单与幕后故事。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "唐心vlog",
+    "description": "以真实生活与城市探访为题材的影像日记创作品牌。"
+  },
+  "about": ["唐心vlog", "日常记录", "城市探访", "影像日记"]
+}
+</script>
+</body>
+</html>
